@@ -52,7 +52,7 @@
     "LICENSE"
   ],
   "scripts": {
-    "test": "node --test ./test/*.test.mjs",
+    "test": "node --test ./test/privacy-and-integrity.test.mjs ./test/suite-cli.test.mjs",
     "catalog:check": "node ./scripts/suite.mjs presets --json",
     "doctor": "node ./scripts/suite.mjs doctor"
   },
