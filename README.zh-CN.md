@@ -10,9 +10,9 @@
 
 **Google Antigravity 1 + 4 全栈原生插件套件旗舰门户 — 零开销纯技能元插件、跨平台总控安装器与全栈工程规范**
 
-[![版本](https://img.shields.io/github/v/tag/Nodifferentiable/antigravity-plugins?label=version&sort=semver&style=flat-square&color=38BDF8&labelColor=0F172A)](CHANGELOG.md)
-[![CI](https://img.shields.io/github/actions/workflow/status/Nodifferentiable/antigravity-plugins/ci.yml?branch=main&label=CI&style=flat-square&logo=githubactions&logoColor=white&labelColor=0F172A)](https://github.com/Nodifferentiable/antigravity-plugins/actions/workflows/ci.yml)
-[![GitHub Stars](https://img.shields.io/github/stars/Nodifferentiable/antigravity-plugins?style=flat-square&color=FACC15&labelColor=0F172A)](https://github.com/Nodifferentiable/antigravity-plugins/stargazers)
+[![版本](https://img.shields.io/github/v/tag/antigravity-plugins/antigravity-plugins?label=version&sort=semver&style=flat-square&color=38BDF8&labelColor=0F172A)](CHANGELOG.md)
+[![CI](https://img.shields.io/github/actions/workflow/status/antigravity-plugins/antigravity-plugins/ci.yml?branch=main&label=CI&style=flat-square&logo=githubactions&logoColor=white&labelColor=0F172A)](https://github.com/antigravity-plugins/antigravity-plugins/actions/workflows/ci.yml)
+[![GitHub Stars](https://img.shields.io/github/stars/antigravity-plugins/antigravity-plugins?style=flat-square&color=FACC15&labelColor=0F172A)](https://github.com/antigravity-plugins/antigravity-plugins/stargazers)
 [![Node.js >= 20](https://img.shields.io/badge/node-%3E%3D20-22C55E?style=flat-square&logo=node.js&logoColor=white&labelColor=0F172A)](#快速安装)
 [![Python >= 3.10](https://img.shields.io/badge/python-%3E%3D3.10%20(可选)-34D399?style=flat-square&logo=python&logoColor=white&labelColor=0F172A)](#快速安装)
 [![零运行期依赖](https://img.shields.io/badge/runtime%20deps-0-38BDF8?style=flat-square&labelColor=0F172A)](#六大工程规范)
@@ -25,7 +25,7 @@
 
 <br />
 
-**`antigravity-plugins`** 是面向 **Google Antigravity**（Desktop 2.0、IDE 与 `agy` CLI）的 **1 + 4 纯原创插件矩阵总控门户**：本身严格保持为**零开销纯技能元插件**（`0` MCP 服务、`0` Hook 钩子、`0` 常驻规则），以一条跨平台命令协同部署与编排四大独立原生插件——**[`agy-memory-harness`](https://github.com/Nodifferentiable/agy-memory-harness)**、**[`agy-context-monitor`](https://github.com/Nodifferentiable/agy-context-monitor)**、**[`agy-cua-desktop`](https://github.com/Nodifferentiable/agy-cua-desktop)** 与 **[`agy-github`](https://github.com/Nodifferentiable/agy-github)**。
+**`antigravity-plugins`** 是面向 **Google Antigravity**（Desktop 2.0、IDE 与 `agy` CLI）的 **1 + 4 纯原创插件矩阵总控门户**：本身严格保持为**零开销纯技能元插件**（`0` MCP 服务、`0` Hook 钩子、`0` 常驻规则），以一条跨平台命令协同部署与编排四大独立原生插件——**[`agy-memory-harness`](https://github.com/antigravity-plugins/agy-memory-harness)**、**[`agy-context-monitor`](https://github.com/antigravity-plugins/agy-context-monitor)**、**[`agy-cua-desktop`](https://github.com/antigravity-plugins/agy-cua-desktop)** 与 **[`agy-github`](https://github.com/antigravity-plugins/agy-github)**。
 
 | 元插件常驻开销 | 套件矩阵拓扑 | 运行期第三方依赖 | `Turbo` 自动模式风控 |
 | :---: | :---: | :---: | :---: |
@@ -55,20 +55,20 @@
 
 ```powershell
 # 一键安装完整 1 + 4 套件（终端自动交互多选，管道模式默认安装 all）
-irm https://raw.githubusercontent.com/Nodifferentiable/antigravity-plugins/main/install.ps1 | iex
+irm https://raw.githubusercontent.com/antigravity-plugins/antigravity-plugins/main/install.ps1 | iex
 
 # 仅安装核心开发套件（memory-harness + context-monitor + agy-github）
-& ([scriptblock]::Create((irm https://raw.githubusercontent.com/Nodifferentiable/antigravity-plugins/main/install.ps1))) --preset core-dev --yes
+& ([scriptblock]::Create((irm https://raw.githubusercontent.com/antigravity-plugins/antigravity-plugins/main/install.ps1))) --preset core-dev --yes
 ```
 
 ### macOS / Linux
 
 ```bash
 # 一键安装完整 1 + 4 套件
-curl -fsSL https://raw.githubusercontent.com/Nodifferentiable/antigravity-plugins/main/install.sh | sh
+curl -fsSL https://raw.githubusercontent.com/antigravity-plugins/antigravity-plugins/main/install.sh | sh
 
 # 仅安装核心开发套件（core-dev）
-curl -fsSL https://raw.githubusercontent.com/Nodifferentiable/antigravity-plugins/main/install.sh | sh -s -- --preset core-dev --yes
+curl -fsSL https://raw.githubusercontent.com/antigravity-plugins/antigravity-plugins/main/install.sh | sh -s -- --preset core-dev --yes
 ```
 
 <details>
@@ -76,7 +76,7 @@ curl -fsSL https://raw.githubusercontent.com/Nodifferentiable/antigravity-plugin
 
 #### 终端交互多选菜单（`↑`/`↓` 移动、`Space` 勾选、`a` 全选、`Enter` 确认）
 ```bash
-git clone --depth 1 https://github.com/Nodifferentiable/antigravity-plugins.git
+git clone --depth 1 https://github.com/antigravity-plugins/antigravity-plugins.git
 cd antigravity-plugins
 node scripts/suite.mjs install
 ```
@@ -100,7 +100,7 @@ agy plugin enable antigravity-plugins
 #### 直接让 Antigravity Agent 自动安装
 完整指引见 [INSTALL_FOR_AGENT.md](INSTALL_FOR_AGENT.md)，或在对话中输入：
 ```text
-请按照 https://raw.githubusercontent.com/Nodifferentiable/antigravity-plugins/main/INSTALL_FOR_AGENT.md 安装 antigravity-plugins 套件，并用 `doctor --json` 汇报体检结果。
+请按照 https://raw.githubusercontent.com/antigravity-plugins/antigravity-plugins/main/INSTALL_FOR_AGENT.md 安装 antigravity-plugins 套件，并用 `doctor --json` 汇报体检结果。
 ```
 
 </details>
@@ -118,28 +118,28 @@ node ~/.gemini/config/plugins/antigravity-plugins/scripts/suite.mjs doctor
 
 ## 四大核心插件全景展示
 
-### 1. [`memory-harness`](https://github.com/Nodifferentiable/agy-memory-harness)（`v0.4.0` · 认知记忆与技能工作台）
+### 1. [`memory-harness`](https://github.com/antigravity-plugins/agy-memory-harness)（`v0.4.0` · 认知记忆与技能工作台）
 > **Antigravity 原生增强伴侣** —— 与官方 Overview、`/swarm`、`/learn` 深度互补而不重复造轮子。
 - **实时会话与工作区跟随**：随正在运行或历史选中的会话自动同步切换轨迹透视、`.agents/skills`、`.agents/rules`、`KEY.md`、`PROJECT_LOG.md` 与项目待办。
 - **项目 ⇄ 全局可视化技能工坊**：双栏管理项目技能与全局技能，支持可视化新建、多文件内联编辑、1 键升降级（Promote/Demote）、从只读插件/内置技能一键 Fork 派生以及中文对照翻译。
 - **零工具钩子延迟的三泳道轨迹透视**：直接解析原生 `transcript.jsonl` 时间戳绘制 `In / Model / Tool` 耗时分布与第 0 行生效规则全景快照（含 `20,000` Token 规则预算条），支持 `Thinking` 思考块一键译为中文。
 - **零 Git 污染五轨记忆**：`Stop` 钩子以 `0` 模型 Token 自动记录工作流水，`KEY.md` 项目记忆不脏仓库 `git status`，并支持一键导出为原生规则。
 
-### 2. [`context-monitor`](https://github.com/Nodifferentiable/agy-context-monitor)（`v1.0.0` · 上下文与算力遥测层）
+### 2. [`context-monitor`](https://github.com/antigravity-plugins/agy-context-monitor)（`v1.0.0` · 上下文与算力遥测层）
 > **零侵入原生可观测插件** —— 不修改 Antigravity 客户端任何核心程序文件。
 - **真实上下文占用与 `/compact` 提醒**：直读 `transcript.jsonl` 中的 `input_tokens + cache_read_tokens + output_tokens`，对比软上限阈值（默认 `200k` / `1M` 窗口）精准提示压缩时机。
 - **三类缓存命中率分析**：同步追踪**最新单步**、**会话整体**与**热身之后**（跳过第 1 步冷启动）缓存命中率与累计节省 Token。
 - **`1 : 0.1 : 5` 等效额度与毫秒级 `tok/s`**：按公开 API 比例折算单轮与今日跨会话消耗，结合 `PreInvocation` / `PostInvocation` / `Stop` 钩子精确计算生成速度（`tok/s`）。
 - **Windows 顶栏常驻胶囊 + 右侧实时面板 + 每轮零 Token 状态条**：支持 6 套主题、左右拖拽调位、Aux Pane 趋势图与不耗费模型上下文的底部状态行。
 
-### 3. [`agy-cua-desktop`](https://github.com/Nodifferentiable/agy-cua-desktop)（`v0.2.0` · 本机桌面与已登录浏览器 CUA 层）
+### 3. [`agy-cua-desktop`](https://github.com/antigravity-plugins/agy-cua-desktop)（`v0.2.0` · 本机桌面与已登录浏览器 CUA 层）
 > **「脚本优先、后台不抢鼠标」的跨平台 Computer Use** —— 基于官方 Cua Driver 驱动 Windows / macOS / Linux。
 - **`<150 ms` 零截图 COM 内省**：`desktop_fast_context` 瞬间枚举带 `self`/`vault` 安全标记的窗口列表，以及 Windows 文件资源管理器路径、高亮选中文件、Excel/Word/PPT 活动文档和剪贴板格式。
 - **紧凑两层 MCP 裁剪（`7 Eager + 45 Lazy`）**：将 `get_window_state` 从 `4,656` 字符压缩到 `305` 字符彻底解决超 `4,096` 字符被宿主丢弃问题，并通过 `run_steps` / `run_script` 单轮批处理 `1..64` 个桌面操作。
 - **后台无头投递 + 本机已登录浏览器联动（`browser_*`）**：配备 `120 ms` 物理鼠标防撞退避让你在编程时不被打扰，同时直接驱动已登录企业 SSO/2FA 的 Chrome/Edge 标签页。
 - **`cua-operator` 多模态隔离与双层护栏**：所有视觉循环隔离在 `commandExecutionPolicy: off` 的子代理中；读写硬禁 `1Password` / `Bitwarden` / `KeePass` / UAC 与自指目标，高危点击弹原生 `force_ask` 确认。
 
-### 4. [`agy-github`](https://github.com/Nodifferentiable/agy-github)（`v0.1.0` · GitHub 全权接入与硬护栏）
+### 4. [`agy-github`](https://github.com/antigravity-plugins/agy-github)（`v0.1.0` · GitHub 全权接入与硬护栏）
 > **零明文系统凭据库 OAuth 桥接 + 四级 `Turbo` 硬护栏** —— 让 AI 安全托管仓库、PR、Issues 与 Actions。
 - **零明文配置 + 官方远程 MCP 热加载**：不在 `mcp_config.json` 写死静态 PAT，仅在内存读取 `gh auth token`（60 秒缓存），登录后通过 `notifications/tools/list_changed` 免重启热加载 **46+ GitHub 官方远程工具**。
 - **兼容 Windows 沙盒代理证书的 `github_api`**：采用原生信任 `NODE_EXTRA_CA_CERTS` 的 Node `fetch` 实现全量 REST v3（自动沿 `Link` 翻页）与 GraphQL v4，彻底避开 Go 版 `gh.exe` 在代理沙盒中的 `x509` 报错。
@@ -234,13 +234,13 @@ node ~/.gemini/config/plugins/antigravity-plugins/scripts/suite.mjs doctor
 
 ## Star 支持与社区治理
 
-如果 **`antigravity-plugins`** 1 + 4 套件帮你在 Google Antigravity 中省下了大量配置、排查与上下文调优时间，欢迎在 [GitHub](https://github.com/Nodifferentiable/antigravity-plugins) 点一颗 ⭐ **Star** 支持我们持续打磨！
+如果 **`antigravity-plugins`** 1 + 4 套件帮你在 Google Antigravity 中省下了大量配置、排查与上下文调优时间，欢迎在 [GitHub](https://github.com/antigravity-plugins/antigravity-plugins) 点一颗 ⭐ **Star** 支持我们持续打磨！
 
-<a href="https://www.star-history.com/#Nodifferentiable/antigravity-plugins&Date">
+<a href="https://www.star-history.com/#antigravity-plugins/antigravity-plugins&Date">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=Nodifferentiable/antigravity-plugins&type=Date&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=Nodifferentiable/antigravity-plugins&type=Date" />
-    <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=Nodifferentiable/antigravity-plugins&type=Date" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=antigravity-plugins/antigravity-plugins&type=Date&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=antigravity-plugins/antigravity-plugins&type=Date" />
+    <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=antigravity-plugins/antigravity-plugins&type=Date" />
   </picture>
 </a>
 

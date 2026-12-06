@@ -34,7 +34,7 @@ This Code of Conduct applies within all community spaces, and also applies when 
 
 ## Enforcement
 
-Instances of abusive, harassing, or otherwise unacceptable behavior may be reported to the project maintainers privately via GitHub Security Advisories at https://github.com/Nodifferentiable/antigravity-plugins/security/advisories/new or via repository issue reporting when appropriate. All complaints will be reviewed and investigated promptly and fairly.
+Instances of abusive, harassing, or otherwise unacceptable behavior may be reported to the project maintainers privately via GitHub Security Advisories at https://github.com/antigravity-plugins/antigravity-plugins/security/advisories/new or via repository issue reporting when appropriate. All complaints will be reviewed and investigated promptly and fairly.
 
 ## Attribution
 

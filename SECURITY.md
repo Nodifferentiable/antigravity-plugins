@@ -12,7 +12,7 @@
 
 - **Zero runtime dependencies**: Pure Node.js `>=20` ESM CLI (`scripts/suite.mjs`) using only built-in `node:*` modules (`package.json` has zero `dependencies`).
 - **Zero-overhead meta-plugin**: `plugin.json` mounts no MCP servers, no hooks, and no always-on rules — only `skills/antigravity-suite/SKILL.md`.
-- **Strict remote repository allowlist**: In default remote mode, `scripts/suite.mjs` accepts only `https://github.com/Nodifferentiable/<repo>.git` URLs and invokes `git clone` via `execFileSync` / `spawnSync` with `--` argument separation and no shell interpolation. Local bare Git URLs require explicit `--allow-local-git` opt-in for isolated testing.
+- **Strict remote repository allowlist**: In default remote mode, `scripts/suite.mjs` accepts only `https://github.com/antigravity-plugins/<repo>.git` URLs (plus legacy `Nodifferentiable/<repo>.git` redirects) and invokes `git clone` via `execFileSync` / `spawnSync` with `--` argument separation and no shell interpolation. Local bare Git URLs require explicit `--allow-local-git` opt-in for isolated testing.
 - **Safe Windows Python probing**: Filters out Windows Store `WindowsApps` stub shims when checking for Python `>= 3.10` and `tkinter`.
 - **Spoke-level enforcement**: Individual spokes retain their own strict boundaries (`agy-github` 4-tier `PreToolUse` + OS-keyring OAuth; `agy-cua-desktop` self/vault isolation + `commandExecutionPolicy: off` subagent isolation).
 
@@ -34,4 +34,4 @@ Please **do not** open a public GitHub issue for suspected security vulnerabilit
 
 Instead, report vulnerabilities privately via **GitHub Security Advisories**:
 
-- https://github.com/Nodifferentiable/antigravity-plugins/security/advisories/new
+- https://github.com/antigravity-plugins/antigravity-plugins/security/advisories/new

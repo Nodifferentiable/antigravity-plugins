@@ -26,7 +26,7 @@ git --version  # Required for remote cloning
 ### Option A: Remote Install from GitHub
 
 ```bash
-git clone --depth 1 --branch main https://github.com/Nodifferentiable/antigravity-plugins.git /tmp/agy-suite-portal
+git clone --depth 1 --branch main https://github.com/antigravity-plugins/antigravity-plugins.git /tmp/agy-suite-portal
 node /tmp/agy-suite-portal/scripts/suite.mjs install --preset all --yes
 ```
 

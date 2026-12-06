@@ -3,7 +3,7 @@
   "suite": {
     "id": "antigravity-plugins",
     "displayName": "Antigravity Plugins & Skills Suite",
-    "repo": "https://github.com/Nodifferentiable/antigravity-plugins.git"
+    "repo": "https://github.com/antigravity-plugins/antigravity-plugins.git"
   },
   "presets": {
     "all": [
@@ -29,7 +29,7 @@
       ],
       "displayName": "Memory Harness",
       "version": "0.4.0",
-      "repo": "https://github.com/Nodifferentiable/agy-memory-harness.git",
+      "repo": "https://github.com/antigravity-plugins/agy-memory-harness.git",
       "runtime": "node",
       "minRuntime": "20.0.0",
       "installDriver": "node-install-mjs",
@@ -47,7 +47,7 @@
       ],
       "displayName": "Context Monitor",
       "version": "1.0.0",
-      "repo": "https://github.com/Nodifferentiable/agy-context-monitor.git",
+      "repo": "https://github.com/antigravity-plugins/agy-context-monitor.git",
       "runtime": "python",
       "minRuntime": "3.10.0",
       "installDriver": "python-setup-local",
@@ -65,7 +65,7 @@
       ],
       "displayName": "Cua Desktop",
       "version": "0.2.0",
-      "repo": "https://github.com/Nodifferentiable/agy-cua-desktop.git",
+      "repo": "https://github.com/antigravity-plugins/agy-cua-desktop.git",
       "runtime": "node",
       "minRuntime": "20.0.0",
       "installDriver": "node-install-mjs",
@@ -82,7 +82,7 @@
       ],
       "displayName": "GitHub Control & Guard",
       "version": "0.1.0",
-      "repo": "https://github.com/Nodifferentiable/agy-github.git",
+      "repo": "https://github.com/antigravity-plugins/agy-github.git",
       "runtime": "node",
       "minRuntime": "20.0.0",
       "installDriver": "node-install-mjs",

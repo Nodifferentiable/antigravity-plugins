@@ -9,7 +9,7 @@ import { fileURLToPath } from "node:url";
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const REPO_ROOT = path.resolve(__dirname, "..");
 const DEFAULT_REGISTRY_PATH = path.join(REPO_ROOT, "registry", "suite-catalog.json");
-const STRICT_GITHUB_REPO_RE = /^https:\/\/github\.com\/Nodifferentiable\/[A-Za-z0-9._-]+\.git$/;
+const STRICT_GITHUB_REPO_RE = /^https:\/\/github\.com\/(?:antigravity-plugins|Nodifferentiable)\/[A-Za-z0-9._-]+\.git$/;
 const COMMANDS = new Set([
   "list",
   "presets",
@@ -103,11 +103,11 @@ export function validateRepoUrl(repoUrl, allowLocalGit = false) {
       return path.resolve(value);
     }
     throw new Error(
-      `Blocked repository URL '${value}': --allow-local-git permits only file:// URLs, existing local Git paths, or https://github.com/Nodifferentiable/<repo>.git.`
+      `Blocked repository URL '${value}': --allow-local-git permits only file:// URLs, existing local Git paths, or https://github.com/antigravity-plugins/<repo>.git.`
     );
   }
   throw new Error(
-    `Blocked untrusted repository URL '${value}'. Only https://github.com/Nodifferentiable/<repo>.git is allowed by default.`
+    `Blocked untrusted repository URL '${value}'. Only https://github.com/antigravity-plugins/<repo>.git is allowed by default.`
   );
 }
 

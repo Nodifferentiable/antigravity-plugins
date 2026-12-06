@@ -8,11 +8,11 @@ set -eu
 #   ./install.sh --local
 #   ./install.sh doctor
 # Remote usage:
-#   curl -fsSL https://raw.githubusercontent.com/Nodifferentiable/antigravity-plugins/main/install.sh | sh
-#   curl -fsSL https://raw.githubusercontent.com/Nodifferentiable/antigravity-plugins/main/install.sh | sh -s -- --preset core-dev
+#   curl -fsSL https://raw.githubusercontent.com/antigravity-plugins/antigravity-plugins/main/install.sh | sh
+#   curl -fsSL https://raw.githubusercontent.com/antigravity-plugins/antigravity-plugins/main/install.sh | sh -s -- --preset core-dev
 
 PLUGIN_NAME="antigravity-plugins"
-DEFAULT_REPO="https://github.com/Nodifferentiable/antigravity-plugins.git"
+DEFAULT_REPO="https://github.com/antigravity-plugins/antigravity-plugins.git"
 if [ -n "${HOME:-}" ]; then
   DEFAULT_TARGET="${HOME}/.gemini/config/plugins/${PLUGIN_NAME}"
 else

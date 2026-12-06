@@ -180,6 +180,10 @@ test("2. alias matching is case-insensitive across id, repoName, and aliases", (
 
 test("3. strict repository URL allowlist rejects untrusted URLs by default", () => {
   assert.equal(
+    validateRepoUrl("https://github.com/antigravity-plugins/agy-github.git", false),
+    "https://github.com/antigravity-plugins/agy-github.git"
+  );
+  assert.equal(
     validateRepoUrl("https://github.com/Nodifferentiable/agy-github.git", false),
     "https://github.com/Nodifferentiable/agy-github.git"
   );

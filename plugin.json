@@ -14,8 +14,8 @@
     "name": "Nodifferentiable",
     "url": "https://github.com/Nodifferentiable"
   },
-  "homepage": "https://github.com/Nodifferentiable/antigravity-plugins",
-  "repository": "https://github.com/Nodifferentiable/antigravity-plugins",
+  "homepage": "https://github.com/antigravity-plugins/antigravity-plugins",
+  "repository": "https://github.com/antigravity-plugins/antigravity-plugins",
   "license": "MIT",
   "keywords": [
     "antigravity",

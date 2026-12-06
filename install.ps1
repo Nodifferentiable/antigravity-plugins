@@ -5,8 +5,8 @@
 #   .\install.ps1 --local
 #   .\install.ps1 doctor
 # Remote usage:
-#   irm https://raw.githubusercontent.com/Nodifferentiable/antigravity-plugins/main/install.ps1 | iex
-#   & ([scriptblock]::Create((irm https://raw.githubusercontent.com/Nodifferentiable/antigravity-plugins/main/install.ps1))) --preset core-dev
+#   irm https://raw.githubusercontent.com/antigravity-plugins/antigravity-plugins/main/install.ps1 | iex
+#   & ([scriptblock]::Create((irm https://raw.githubusercontent.com/antigravity-plugins/antigravity-plugins/main/install.ps1))) --preset core-dev
 
 $__agySuiteScriptPath = ""
 if ($null -ne $MyInvocation.MyCommand -and $null -ne $MyInvocation.MyCommand.PSObject.Properties["Path"]) {
@@ -35,7 +35,7 @@ $__agySuiteState = @{ ExitCode = 0 }
   )
 
   $ErrorActionPreference = "Stop"
-  $defaultRepo = "https://github.com/Nodifferentiable/antigravity-plugins.git"
+  $defaultRepo = "https://github.com/antigravity-plugins/antigravity-plugins.git"
 
   if (-not (Get-Command node -ErrorAction SilentlyContinue)) {
     Write-Error "Node.js >= 20 is required. Install Node.js first: https://nodejs.org/" -ErrorAction Continue

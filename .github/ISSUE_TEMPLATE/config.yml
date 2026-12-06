@@ -1,8 +1,8 @@
 blank_issues_enabled: true
 contact_links:
   - name: Suite Discussions & Playbooks
-    url: https://github.com/Nodifferentiable/antigravity-plugins/discussions
+    url: https://github.com/antigravity-plugins/antigravity-plugins/discussions
     about: Ask usage questions, share multi-plugin workflows, or discuss suite presets.
   - name: Report a Security Vulnerability Privately
-    url: https://github.com/Nodifferentiable/antigravity-plugins/security/advisories/new
+    url: https://github.com/antigravity-plugins/antigravity-plugins/security/advisories/new
     about: Report supply-chain, URL-allowlist, or installer security issues confidentially.

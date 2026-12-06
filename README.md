@@ -10,9 +10,9 @@
 
 **The Official 1 + 4 Suite Portal & Engineering Blueprint for Google Antigravity — Zero-Overhead Meta-Plugin, Cross-Platform Installer, and Full-Stack Memory, Telemetry, Desktop CUA & GitHub Guardrails**
 
-[![Version](https://img.shields.io/github/v/tag/Nodifferentiable/antigravity-plugins?label=version&sort=semver&style=flat-square&color=38BDF8&labelColor=0F172A)](CHANGELOG.md)
-[![CI](https://img.shields.io/github/actions/workflow/status/Nodifferentiable/antigravity-plugins/ci.yml?branch=main&label=CI&style=flat-square&logo=githubactions&logoColor=white&labelColor=0F172A)](https://github.com/Nodifferentiable/antigravity-plugins/actions/workflows/ci.yml)
-[![GitHub Stars](https://img.shields.io/github/stars/Nodifferentiable/antigravity-plugins?style=flat-square&color=FACC15&labelColor=0F172A)](https://github.com/Nodifferentiable/antigravity-plugins/stargazers)
+[![Version](https://img.shields.io/github/v/tag/antigravity-plugins/antigravity-plugins?label=version&sort=semver&style=flat-square&color=38BDF8&labelColor=0F172A)](CHANGELOG.md)
+[![CI](https://img.shields.io/github/actions/workflow/status/antigravity-plugins/antigravity-plugins/ci.yml?branch=main&label=CI&style=flat-square&logo=githubactions&logoColor=white&labelColor=0F172A)](https://github.com/antigravity-plugins/antigravity-plugins/actions/workflows/ci.yml)
+[![GitHub Stars](https://img.shields.io/github/stars/antigravity-plugins/antigravity-plugins?style=flat-square&color=FACC15&labelColor=0F172A)](https://github.com/antigravity-plugins/antigravity-plugins/stargazers)
 [![Node.js >= 20](https://img.shields.io/badge/node-%3E%3D20-22C55E?style=flat-square&logo=node.js&logoColor=white&labelColor=0F172A)](#quick-install)
 [![Python >= 3.10](https://img.shields.io/badge/python-%3E%3D3.10%20(optional)-34D399?style=flat-square&logo=python&logoColor=white&labelColor=0F172A)](#quick-install)
 [![Runtime Deps](https://img.shields.io/badge/runtime%20deps-0-38BDF8?style=flat-square&labelColor=0F172A)](#6-engineering-pillars)
@@ -25,7 +25,7 @@ English · [简体中文](README.zh-CN.md) · [1 + 4 Architecture](#1--4-suite-a
 
 <br />
 
-**`antigravity-plugins`** is the flagship portal repository and zero-overhead skill-only meta-plugin (`0` MCP servers, `0` hooks, `0` always-on rules) uniting **4 pure original production plugins** for **Google Antigravity** (Desktop 2.0, IDE, and `agy` CLI): **[`agy-memory-harness`](https://github.com/Nodifferentiable/agy-memory-harness)**, **[`agy-context-monitor`](https://github.com/Nodifferentiable/agy-context-monitor)**, **[`agy-cua-desktop`](https://github.com/Nodifferentiable/agy-cua-desktop)**, and **[`agy-github`](https://github.com/Nodifferentiable/agy-github)**.
+**`antigravity-plugins`** is the flagship portal repository and zero-overhead skill-only meta-plugin (`0` MCP servers, `0` hooks, `0` always-on rules) uniting **4 pure original production plugins** for **Google Antigravity** (Desktop 2.0, IDE, and `agy` CLI): **[`agy-memory-harness`](https://github.com/antigravity-plugins/agy-memory-harness)**, **[`agy-context-monitor`](https://github.com/antigravity-plugins/agy-context-monitor)**, **[`agy-cua-desktop`](https://github.com/antigravity-plugins/agy-cua-desktop)**, and **[`agy-github`](https://github.com/antigravity-plugins/agy-github)**.
 
 | Meta-Plugin Overhead | Suite Topology | Runtime Dependencies | `Turbo` Mode Safety |
 | :---: | :---: | :---: | :---: |
@@ -55,20 +55,20 @@ Each spoke repository stays completely standalone (installable on its own or via
 
 ```powershell
 # Install the full 1 + 4 suite (non-interactive or TTY checklist)
-irm https://raw.githubusercontent.com/Nodifferentiable/antigravity-plugins/main/install.ps1 | iex
+irm https://raw.githubusercontent.com/antigravity-plugins/antigravity-plugins/main/install.ps1 | iex
 
 # Install the core developer preset (memory-harness + context-monitor + agy-github)
-& ([scriptblock]::Create((irm https://raw.githubusercontent.com/Nodifferentiable/antigravity-plugins/main/install.ps1))) --preset core-dev --yes
+& ([scriptblock]::Create((irm https://raw.githubusercontent.com/antigravity-plugins/antigravity-plugins/main/install.ps1))) --preset core-dev --yes
 ```
 
 ### macOS / Linux
 
 ```bash
 # Install the full 1 + 4 suite
-curl -fsSL https://raw.githubusercontent.com/Nodifferentiable/antigravity-plugins/main/install.sh | sh
+curl -fsSL https://raw.githubusercontent.com/antigravity-plugins/antigravity-plugins/main/install.sh | sh
 
 # Install only the core developer preset
-curl -fsSL https://raw.githubusercontent.com/Nodifferentiable/antigravity-plugins/main/install.sh | sh -s -- --preset core-dev --yes
+curl -fsSL https://raw.githubusercontent.com/antigravity-plugins/antigravity-plugins/main/install.sh | sh -s -- --preset core-dev --yes
 ```
 
 <details>
@@ -76,7 +76,7 @@ curl -fsSL https://raw.githubusercontent.com/Nodifferentiable/antigravity-plugin
 
 #### Interactive TTY Checklist (pick plugins with `↑`/`↓`, `Space`, `a`, `Enter`)
 ```bash
-git clone --depth 1 https://github.com/Nodifferentiable/antigravity-plugins.git
+git clone --depth 1 https://github.com/antigravity-plugins/antigravity-plugins.git
 cd antigravity-plugins
 node scripts/suite.mjs install
 ```
@@ -100,7 +100,7 @@ agy plugin enable antigravity-plugins
 #### Let Antigravity Install It Directly
 See [INSTALL_FOR_AGENT.md](INSTALL_FOR_AGENT.md) or prompt:
 ```text
-Follow https://raw.githubusercontent.com/Nodifferentiable/antigravity-plugins/main/INSTALL_FOR_AGENT.md to install the antigravity-plugins suite and verify with `doctor --json`.
+Follow https://raw.githubusercontent.com/antigravity-plugins/antigravity-plugins/main/INSTALL_FOR_AGENT.md to install the antigravity-plugins suite and verify with `doctor --json`.
 ```
 
 </details>
@@ -118,28 +118,28 @@ node ~/.gemini/config/plugins/antigravity-plugins/scripts/suite.mjs doctor
 
 ## Suite Plugin Showcase
 
-### 1. [`memory-harness`](https://github.com/Nodifferentiable/agy-memory-harness) (`v0.4.0` · Cognitive & Memory Layer)
+### 1. [`memory-harness`](https://github.com/antigravity-plugins/agy-memory-harness) (`v0.4.0` · Cognitive & Memory Layer)
 > **Antigravity-native visual companion** that pairs seamlessly with built-in Overview, `/swarm`, and `/learn` without duplicating them.
 - **Live Session & Workspace Following**: Automatically follows whichever running or historical Antigravity conversation you select, syncing Trajectory, `.agents/skills`, `.agents/rules`, `KEY.md`, `PROJECT_LOG.md`, and Todos together.
 - **Project ⇄ Global Skill & Rule Workbench**: Manage `<project>/.agents/skills/` side-by-side with global skills — visual creation wizard, inline multi-file editing (`SKILL.md`, `scripts/`, `references/`), 1-click **Promote / Demote**, **Fork** read-only skills, and on-demand Chinese translation.
 - **3-Lane Trajectory Inspector & Initial Context Snapshot**: Inspect Row 0 effective `AGENTS.md` + `.agents/rules/*.md` against the `20,000`-token budget meter and trace `In / Model / Tool` latencies from native `transcript.jsonl` timestamps with **zero `PreToolUse` overhead**.
 - **Zero-Git-Pollution 5-Track Memory**: `Stop` hook auto-journals milestones at `0` model tokens while keeping project-isolated `KEY.md` notes out of `git status`, with 1-click export to native rules.
 
-### 2. [`context-monitor`](https://github.com/Nodifferentiable/agy-context-monitor) (`v1.0.0` · Telemetry & Cost Layer)
+### 2. [`context-monitor`](https://github.com/antigravity-plugins/agy-context-monitor) (`v1.0.0` · Telemetry & Cost Layer)
 > **Zero-intrusion token, cache, and speed observability** — never patches Antigravity's core files.
 - **Exact Context Window & `/compact` Meter**: Reads `input_tokens + cache_read_tokens + output_tokens` directly from `transcript.jsonl` against a configurable soft threshold (default `200k` of `1M`).
 - **Three-Stage Cache Hit Rates**: Tracks **latest step**, **session overall**, and **post-warmup** (excluding cold-start step 1) cache hit rates plus cumulative saved tokens.
 - **`1 : 0.1 : 5` Equivalent API Quota & Hook-ms `tok/s`**: Converts new input (`×1`), cache read (`×0.1`), and output (`×5`) per-turn and daily, paired with millisecond-accurate `PreInvocation` / `PostInvocation` / `Stop` generation throughput (`tok/s`).
 - **Windows Top-Bar Capsule + Aux Pane + Zero-Token Inline Badge**: Floating pill docked cleanly next to the `Window` menu (6 theme presets, drag-to-position, style palette) alongside an interactive Aux Pane dashboard and zero-context-cost reply status bar.
 
-### 3. [`agy-cua-desktop`](https://github.com/Nodifferentiable/agy-cua-desktop) (`v0.2.0` · Desktop & Logged-In Browser Layer)
+### 3. [`agy-cua-desktop`](https://github.com/antigravity-plugins/agy-cua-desktop) (`v0.2.0` · Desktop & Logged-In Browser Layer)
 > **Script-first, background-first Computer Use** on Windows, macOS, and Linux via official Cua Driver.
 - **`<150 ms` Zero-Screenshot COM Introspection**: `desktop_fast_context` enumerates windows (`self`/`vault` flags) plus open File Explorer paths, highlighted selections, active Excel/Word/PowerPoint docs, and clipboard metadata in `<150 ms`.
 - **Compact 2-Tier MCP Curation (`7 Eager + 45 Lazy`)**: Compacts `get_window_state` from `4,656` down to `305` characters (eliminating `>4,096`-char drops) while batching `1..64` UIA actions in `run_steps` or `run_script`.
 - **Headless Background + Logged-In Chrome/Edge (`browser_*`)**: Operates behind your cursor with `120 ms` collision deferral so you keep typing uninterrupted, while reusing your already-authenticated Chrome/Edge sessions.
 - **`cua-operator` Multimodal Isolation & Guardrails**: Visual loops run inside `cua-operator` (`commandExecutionPolicy: off`); hard-blocks `1Password`, `Bitwarden`, `KeePass`, UAC, and self-targeting; forces `force_ask` on `kill_app` and financial/destructive UI actions.
 
-### 4. [`agy-github`](https://github.com/Nodifferentiable/agy-github) (`v0.1.0` · GitHub Control & Safety Layer)
+### 4. [`agy-github`](https://github.com/antigravity-plugins/agy-github) (`v0.1.0` · GitHub Control & Safety Layer)
 > **Zero-plaintext OAuth bridge & 4-tier `Turbo` guardrails** for safe autonomous GitHub operations.
 - **OS-Keyring `gh` OAuth + Hot-Loading**: Zero static PATs in `mcp_config.json`; reads `gh auth token` strictly in memory (`60s` TTL) and hot-loads **46+ official GitHub remote MCP tools** (`api.githubcopilot.com/mcp/`) via `notifications/tools/list_changed`.
 - **Windows-Sandbox-Safe `github_api`**: Uses Node `fetch` (natively honoring `NODE_EXTRA_CA_CERTS`) for full REST v3 (auto `Link` pagination) and GraphQL v4 calls, bypassing Go `gh.exe` `x509` proxy certificate failures.
@@ -234,13 +234,13 @@ Yes! Every spoke (`agy-memory-harness`, `agy-context-monitor`, `agy-cua-desktop`
 
 ## Star Support & Governance
 
-If the **`antigravity-plugins`** 1 + 4 suite streamlines your daily Google Antigravity workflow, please consider giving the repository a ⭐ **Star** on [GitHub](https://github.com/Nodifferentiable/antigravity-plugins) so more Antigravity developers can discover it!
+If the **`antigravity-plugins`** 1 + 4 suite streamlines your daily Google Antigravity workflow, please consider giving the repository a ⭐ **Star** on [GitHub](https://github.com/antigravity-plugins/antigravity-plugins) so more Antigravity developers can discover it!
 
-<a href="https://www.star-history.com/#Nodifferentiable/antigravity-plugins&Date">
+<a href="https://www.star-history.com/#antigravity-plugins/antigravity-plugins&Date">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=Nodifferentiable/antigravity-plugins&type=Date&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=Nodifferentiable/antigravity-plugins&type=Date" />
-    <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=Nodifferentiable/antigravity-plugins&type=Date" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=antigravity-plugins/antigravity-plugins&type=Date&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=antigravity-plugins/antigravity-plugins&type=Date" />
+    <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=antigravity-plugins/antigravity-plugins&type=Date" />
   </picture>
 </a>
 

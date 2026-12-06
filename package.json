@@ -17,13 +17,13 @@
       "url": "https://github.com/huxin-li"
     }
   ],
-  "homepage": "https://github.com/Nodifferentiable/antigravity-plugins#readme",
+  "homepage": "https://github.com/antigravity-plugins/antigravity-plugins#readme",
   "repository": {
     "type": "git",
-    "url": "https://github.com/Nodifferentiable/antigravity-plugins.git"
+    "url": "https://github.com/antigravity-plugins/antigravity-plugins.git"
   },
   "bugs": {
-    "url": "https://github.com/Nodifferentiable/antigravity-plugins/issues"
+    "url": "https://github.com/antigravity-plugins/antigravity-plugins/issues"
   },
   "license": "MIT",
   "engines": {
