@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 480" width="980" height="480" fill="none">
+  <rect width="980" height="480" rx="18" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5" />
+  <text x="490" y="36" text-anchor="middle" fill="#0F172A" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="18" font-weight="700">antigravity-plugins v0.1.0 — 1 + 4 Full-Stack Antigravity Suite Architecture</text>
+
+  <!-- Hub Layer -->
+  <rect x="30" y="56" width="920" height="86" rx="14" fill="#FFFFFF" stroke="#0284C7" stroke-width="2" />
+  <text x="52" y="84" fill="#0369A1" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="700">Portal Meta-Plugin &amp; CLI Orchestrator · antigravity-plugins (v0.1.0)</text>
+  <text x="52" y="106" fill="#334155" font-family="Inter, system-ui, sans-serif" font-size="12">Skill-Only Meta-Plugin: 0 MCP Servers · 0 Hooks · 0 Always-On Rules (only /antigravity-suite SKILL.md)</text>
+  <text x="52" y="126" fill="#64748B" font-family="Inter, system-ui, sans-serif" font-size="11">scripts/suite.mjs (presets: all | core-dev · TTY checklist · --local / GitHub allowlist clone)  ·  registry/suite-catalog.json</text>
+
+  <!-- Connectors Hub -> 4 Spokes -->
+  <path d="M140 142V172M373 142V172M606 142V172M840 142V172" stroke="#94A3B8" stroke-width="2" />
+  <polygon points="135,172 145,172 140,180" fill="#0284C7" />
+  <polygon points="368,172 378,172 373,180" fill="#059669" />
+  <polygon points="601,172 611,172 606,180" fill="#7C3AED" />
+  <polygon points="835,172 845,172 840,180" fill="#D97706" />
+
+  <!-- Spoke 1: Memory Harness -->
+  <rect x="30" y="182" width="218" height="178" rx="12" fill="#FFFFFF" stroke="#0284C7" stroke-width="1.8" />
+  <text x="139" y="208" text-anchor="middle" fill="#0369A1" font-family="Inter, system-ui, sans-serif" font-size="13.5" font-weight="700">memory-harness</text>
+  <text x="139" y="226" text-anchor="middle" fill="#64748B" font-family="Inter, system-ui, sans-serif" font-size="11">agy-memory-harness · v0.4.0</text>
+  <rect x="44" y="238" width="190" height="48" rx="8" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1" />
+  <text x="139" y="258" text-anchor="middle" fill="#1E3A8A" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="600">Session-Following Trajectory</text>
+  <text x="139" y="275" text-anchor="middle" fill="#0369A1" font-family="Inter, system-ui, sans-serif" font-size="10">3-lane In/Model/Tool + ZH translate</text>
+  <rect x="44" y="294" width="190" height="52" rx="8" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1" />
+  <text x="139" y="314" text-anchor="middle" fill="#0F172A" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="600">Skills &amp; 5-Track Memory</text>
+  <text x="139" y="331" text-anchor="middle" fill="#475569" font-family="Inter, system-ui, sans-serif" font-size="10">Node &gt;= 20 · Zero-git-pollution KEY</text>
+
+  <!-- Spoke 2: Context Monitor -->
+  <rect x="264" y="182" width="218" height="178" rx="12" fill="#FFFFFF" stroke="#059669" stroke-width="1.8" />
+  <text x="373" y="208" text-anchor="middle" fill="#047857" font-family="Inter, system-ui, sans-serif" font-size="13.5" font-weight="700">context-monitor</text>
+  <text x="373" y="226" text-anchor="middle" fill="#64748B" font-family="Inter, system-ui, sans-serif" font-size="11">agy-context-monitor · v1.0.0</text>
+  <rect x="278" y="238" width="190" height="48" rx="8" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="1" />
+  <text x="373" y="258" text-anchor="middle" fill="#065F46" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="600">Context &amp; Cache Telemetry</text>
+  <text x="373" y="275" text-anchor="middle" fill="#047857" font-family="Inter, system-ui, sans-serif" font-size="10">1:0.1:5 quota · Hook-ms tok/s</text>
+  <rect x="278" y="294" width="190" height="52" rx="8" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1" />
+  <text x="373" y="314" text-anchor="middle" fill="#0F172A" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="600">Aux Pane + Top-Bar Capsule</text>
+  <text x="373" y="331" text-anchor="middle" fill="#475569" font-family="Inter, system-ui, sans-serif" font-size="10">Python &gt;= 3.10 · Graceful Skip</text>
+
+  <!-- Spoke 3: Cua Desktop -->
+  <rect x="498" y="182" width="218" height="178" rx="12" fill="#FFFFFF" stroke="#7C3AED" stroke-width="1.8" />
+  <text x="607" y="208" text-anchor="middle" fill="#5B21B6" font-family="Inter, system-ui, sans-serif" font-size="13.5" font-weight="700">agy-cua-desktop</text>
+  <text x="607" y="226" text-anchor="middle" fill="#64748B" font-family="Inter, system-ui, sans-serif" font-size="11">agy-cua-desktop · v0.2.0</text>
+  <rect x="512" y="238" width="190" height="48" rx="8" fill="#F5F3FF" stroke="#C4B5FD" stroke-width="1" />
+  <text x="607" y="258" text-anchor="middle" fill="#4C1D95" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="600">Script-First Desktop CUA</text>
+  <text x="607" y="275" text-anchor="middle" fill="#6D28D9" font-family="Inter, system-ui, sans-serif" font-size="10">&lt;150ms COM · 7 Eager + 45 Lazy</text>
+  <rect x="512" y="294" width="190" height="52" rx="8" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1" />
+  <text x="607" y="314" text-anchor="middle" fill="#0F172A" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="600">cua-operator Isolation</text>
+  <text x="607" y="331" text-anchor="middle" fill="#475569" font-family="Inter, system-ui, sans-serif" font-size="10">Node &gt;= 20 · Self/Vault Guard</text>
+
+  <!-- Spoke 4: GitHub Control & Guard -->
+  <rect x="732" y="182" width="218" height="178" rx="12" fill="#FFFFFF" stroke="#D97706" stroke-width="1.8" />
+  <text x="841" y="208" text-anchor="middle" fill="#92400E" font-family="Inter, system-ui, sans-serif" font-size="13.5" font-weight="700">agy-github</text>
+  <text x="841" y="226" text-anchor="middle" fill="#64748B" font-family="Inter, system-ui, sans-serif" font-size="11">agy-github · v0.1.0</text>
+  <rect x="746" y="238" width="190" height="48" rx="8" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1" />
+  <text x="841" y="258" text-anchor="middle" fill="#78350F" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="600">Zero-Plaintext OAuth Bridge</text>
+  <text x="841" y="275" text-anchor="middle" fill="#B45309" font-family="Inter, system-ui, sans-serif" font-size="10">46+ Official MCP + github_api</text>
+  <rect x="746" y="294" width="190" height="52" rx="8" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1" />
+  <text x="841" y="314" text-anchor="middle" fill="#0F172A" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="600">4-Tier Turbo Guardrails</text>
+  <text x="841" y="331" text-anchor="middle" fill="#475569" font-family="Inter, system-ui, sans-serif" font-size="10">Node &gt;= 20 · Sandbox Fetch TLS</text>
+
+  <!-- Connectors Spokes -> Host -->
+  <path d="M139 360V384M373 360V384M607 360V384M841 360V384" stroke="#94A3B8" stroke-width="2" />
+
+  <!-- Host Runtime Plane -->
+  <rect x="30" y="386" width="920" height="72" rx="14" fill="#FFFFFF" stroke="#64748B" stroke-width="1.8" />
+  <text x="490" y="414" text-anchor="middle" fill="#0F172A" font-family="Inter, system-ui, sans-serif" font-size="13.5" font-weight="700">Google Antigravity Host (Desktop 2.0 · IDE · agy CLI)</text>
+  <text x="490" y="438" text-anchor="middle" fill="#475569" font-family="Inter, system-ui, sans-serif" font-size="11.5">Auto-Discovery (~/.gemini/config/plugins/)  ·  LS Hot-Refresh (GetAllPlugins / RefreshMcpServers)  ·  PreToolUse Turbo Safety</text>
+</svg>

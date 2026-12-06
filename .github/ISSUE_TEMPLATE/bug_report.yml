@@ -1,0 +1,48 @@
+name: Bug Report
+description: Report a bug in the antigravity-plugins suite portal or suite.mjs CLI
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: What happened?
+      description: A clear description of the bug and what you expected instead.
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating System
+      options:
+        - Windows
+        - macOS
+        - Linux
+    validations:
+      required: true
+  - type: dropdown
+    id: scope
+    attributes:
+      label: Affected Plugin / Component
+      options:
+        - suite.mjs CLI / Installer
+        - antigravity-suite SKILL.md
+        - suite-catalog.json / Presets
+        - Documentation / Diagrams
+    validations:
+      required: true
+  - type: textarea
+    id: doctor
+    attributes:
+      label: Suite Doctor Output
+      description: Paste output of `node ~/.gemini/config/plugins/antigravity-plugins/scripts/suite.mjs doctor --json` (or `node scripts/suite.mjs doctor --json`).
+      render: json
+    validations:
+      required: false
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to Reproduce
+      description: Exact command, preset, or flags used.
+    validations:
+      required: true

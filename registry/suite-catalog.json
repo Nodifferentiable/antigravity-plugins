@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "suite": {
+    "id": "antigravity-plugins",
+    "displayName": "Antigravity Plugins & Skills Suite",
+    "repo": "https://github.com/Nodifferentiable/antigravity-plugins.git"
+  },
+  "presets": {
+    "all": [
+      "memory-harness",
+      "context-monitor",
+      "agy-cua-desktop",
+      "agy-github"
+    ],
+    "core-dev": [
+      "memory-harness",
+      "context-monitor",
+      "agy-github"
+    ]
+  },
+  "plugins": [
+    {
+      "id": "memory-harness",
+      "repoName": "agy-memory-harness",
+      "aliases": [
+        "memory",
+        "harness",
+        "agy-memory-harness"
+      ],
+      "displayName": "Memory Harness",
+      "version": "0.4.0",
+      "repo": "https://github.com/Nodifferentiable/agy-memory-harness.git",
+      "runtime": "node",
+      "minRuntime": "20.0.0",
+      "installDriver": "node-install-mjs",
+      "mcpServerName": "memory-harness_harness",
+      "summaryEn": "Antigravity-native visual companion: live session-following trajectory inspector with Chinese translation, Project <-> Global skill & rule workbench, zero-git-pollution auto project logs, and cross-session todos.",
+      "summaryZh": "Antigravity 原生增强伴侣：实时会话跟随轨迹中文透视、项目⇄全局技能与规则可视化工作坊、零 Git 污染五轨记忆与跨会话待办。"
+    },
+    {
+      "id": "context-monitor",
+      "repoName": "agy-context-monitor",
+      "aliases": [
+        "monitor",
+        "context",
+        "agy-context-monitor"
+      ],
+      "displayName": "Context Monitor",
+      "version": "1.0.0",
+      "repo": "https://github.com/Nodifferentiable/agy-context-monitor.git",
+      "runtime": "python",
+      "minRuntime": "3.10.0",
+      "installDriver": "python-setup-local",
+      "mcpServerName": "context-monitor_monitor",
+      "summaryEn": "Zero-intrusion telemetry for Antigravity: exact context window usage, 3-stage cache hit rates, 1:0.1:5 equivalent API quota, Hook-ms tok/s speed, Aux Pane dashboard, Windows top-bar capsule, and zero-token inline badge.",
+      "summaryZh": "零侵入算力与上下文监控：精确窗口占用、三类缓存命中率、1:0.1:5 等效额度、Hook 毫秒级 tok/s 测速、右侧实时面板与 Windows 顶栏胶囊。"
+    },
+    {
+      "id": "agy-cua-desktop",
+      "repoName": "agy-cua-desktop",
+      "aliases": [
+        "cua",
+        "desktop",
+        "cua-desktop"
+      ],
+      "displayName": "Cua Desktop",
+      "version": "0.2.0",
+      "repo": "https://github.com/Nodifferentiable/agy-cua-desktop.git",
+      "runtime": "node",
+      "minRuntime": "20.0.0",
+      "installDriver": "node-install-mjs",
+      "mcpServerName": "agy-cua-desktop_cua",
+      "summaryEn": "Script-first, background-first Computer Use for Windows, macOS, and Linux: <150ms COM introspection, 7 Eager + 45 Lazy MCP tools, cua-operator visual isolation, logged-in Chrome/Edge driving, and Turbo PreToolUse guardrails.",
+      "summaryZh": "「脚本优先、后台不抢鼠标」跨平台桌面与已登录浏览器自动化：<150 ms COM 内省、7 Eager + 45 Lazy 紧凑 MCP 桥接、cua-operator 隔离子代理与 Turbo 安全护栏。"
+    },
+    {
+      "id": "agy-github",
+      "repoName": "agy-github",
+      "aliases": [
+        "github",
+        "gh"
+      ],
+      "displayName": "GitHub Control & Guard",
+      "version": "0.1.0",
+      "repo": "https://github.com/Nodifferentiable/agy-github.git",
+      "runtime": "node",
+      "minRuntime": "20.0.0",
+      "installDriver": "node-install-mjs",
+      "mcpServerName": "agy-github_github",
+      "summaryEn": "Zero-plaintext gh OS-keyring OAuth bridge to GitHub's official remote MCP (46+ hot-loaded tools), sandbox-safe Node fetch github_api (REST v3 + GraphQL v4), and 4-tier Turbo PreToolUse guardrails.",
+      "summaryZh": "零明文系统凭据库 OAuth 桥接 GitHub 官方远程 MCP（46+ 热加载工具）、兼容 Windows 沙盒代理证书的 github_api（REST v3 + GraphQL v4）与四级 Turbo 硬护栏。"
+    }
+  ]
+}

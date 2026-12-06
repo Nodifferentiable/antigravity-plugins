@@ -1,0 +1,16 @@
+node_modules/
+.DS_Store
+Thumbs.db
+*.log
+coverage/
+.tmp/
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+*.local.*
+*.bak
+.agents/
+.gemini/

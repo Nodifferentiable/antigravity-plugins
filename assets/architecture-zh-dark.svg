@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 480" width="980" height="480" fill="none">
+  <rect width="980" height="480" rx="18" fill="#0F172A" stroke="#334155" stroke-width="1.5" />
+  <text x="490" y="36" text-anchor="middle" fill="#F8FAFC" font-family="PingFang SC, Microsoft YaHei, Inter, system-ui, sans-serif" font-size="18" font-weight="700">antigravity-plugins v0.1.0 — 1 + 4 全栈原生插件套件架构</text>
+
+  <!-- Hub Layer -->
+  <rect x="30" y="56" width="920" height="86" rx="14" fill="#1E293B" stroke="#38BDF8" stroke-width="2" />
+  <text x="52" y="84" fill="#38BDF8" font-family="PingFang SC, Microsoft YaHei, Inter, system-ui, sans-serif" font-size="14" font-weight="700">旗舰门户元插件与套件安装总控 · antigravity-plugins (v0.1.0)</text>
+  <text x="52" y="106" fill="#CBD5E1" font-family="PingFang SC, Microsoft YaHei, Inter, system-ui, sans-serif" font-size="12">零开销纯技能元插件：0 MCP 服务 · 0 Hook 钩子 · 0 常驻规则（仅挂载 /antigravity-suite SKILL.md）</text>
+  <text x="52" y="126" fill="#94A3B8" font-family="PingFang SC, Microsoft YaHei, Inter, system-ui, sans-serif" font-size="11">scripts/suite.mjs（预设 all | core-dev · 终端多选清单 · --local 本地 / GitHub 白名单克隆） · registry/suite-catalog.json</text>
+
+  <!-- Connectors Hub -> 4 Spokes -->
+  <path d="M140 142V172M373 142V172M606 142V172M840 142V172" stroke="#475569" stroke-width="2" />
+  <polygon points="135,172 145,172 140,180" fill="#38BDF8" />
+  <polygon points="368,172 378,172 373,180" fill="#34D399" />
+  <polygon points="601,172 611,172 606,180" fill="#A78BFA" />
+  <polygon points="835,172 845,172 840,180" fill="#FBBF24" />
+
+  <!-- Spoke 1: Memory Harness -->
+  <rect x="30" y="182" width="218" height="178" rx="12" fill="#1E293B" stroke="#38BDF8" stroke-width="1.8" />
+  <text x="139" y="208" text-anchor="middle" fill="#38BDF8" font-family="PingFang SC, Microsoft YaHei, Inter, system-ui, sans-serif" font-size="13.5" font-weight="700">memory-harness</text>
+  <text x="139" y="226" text-anchor="middle" fill="#94A3B8" font-family="PingFang SC, Microsoft YaHei, Inter, system-ui, sans-serif" font-size="11">agy-memory-harness · v0.4.0</text>
+  <rect x="44" y="238" width="190" height="48" rx="8" fill="#0C4A6E" stroke="#0284C7" stroke-width="1" />
+  <text x="139" y="258" text-anchor="middle" fill="#E0F2FE" font-family="PingFang SC, Microsoft YaHei, Inter, system-ui, sans-serif" font-size="11" font-weight="600">实时会话跟随轨迹透视</text>
+  <text x="139" y="275" text-anchor="middle" fill="#7DD3FC" font-family="PingFang SC, Microsoft YaHei, Inter, system-ui, sans-serif" font-size="10">三泳道耗时 + Thinking 中文翻译</text>
+  <rect x="44" y="294" width="190" height="52" rx="8" fill="#0F172A" stroke="#334155" stroke-width="1" />
+  <text x="139" y="314" text-anchor="middle" fill="#F8FAFC" font-family="PingFang SC, Microsoft YaHei, Inter, system-ui, sans-serif" font-size="11" font-weight="600">技能工坊与五轨记忆</text>
+  <text x="139" y="331" text-anchor="middle" fill="#94A3B8" font-family="PingFang SC, Microsoft YaHei, Inter, system-ui, sans-serif" font-size="10">Node &gt;= 20 · 零 Git 污染 KEY.md</text>
+
+  <!-- Spoke 2: Context Monitor -->
+  <rect x="264" y="182" width="218" height="178" rx="12" fill="#1E293B" stroke="#34D399" stroke-width="1.8" />
+  <text x="373" y="208" text-anchor="middle" fill="#34D399" font-family="PingFang SC, Microsoft YaHei, Inter, system-ui, sans-serif" font-size="13.5" font-weight="700">context-monitor</text>
+  <text x="373" y="226" text-anchor="middle" fill="#94A3B8" font-family="PingFang SC, Microsoft YaHei, Inter, system-ui, sans-serif" font-size="11">agy-context-monitor · v1.0.0</text>
+  <rect x="278" y="238" width="190" height="48" rx="8" fill="#064E3B" stroke="#10B981" stroke-width="1" />
+  <text x="373" y="258" text-anchor="middle" fill="#ECFDF5" font-family="PingFang SC, Microsoft YaHei, Inter, system-ui, sans-serif" font-size="11" font-weight="600">上下文与缓存命中监控</text>
+  <text x="373" y="275" text-anchor="middle" fill="#6EE7B7" font-family="PingFang SC, Microsoft YaHei, Inter, system-ui, sans-serif" font-size="10">1:0.1:5 等效额度 · Hook 毫秒 tok/s</text>
+  <rect x="278" y="294" width="190" height="52" rx="8" fill="#0F172A" stroke="#334155" stroke-width="1" />
+  <text x="373" y="314" text-anchor="middle" fill="#F8FAFC" font-family="PingFang SC, Microsoft YaHei, Inter, system-ui, sans-serif" font-size="11" font-weight="600">右侧面板 + 顶部常驻胶囊</text>
+  <text x="373" y="331" text-anchor="middle" fill="#94A3B8" font-family="PingFang SC, Microsoft YaHei, Inter, system-ui, sans-serif" font-size="10">Python &gt;= 3.10 · 缺环境优雅跳过</text>
+
+  <!-- Spoke 3: Cua Desktop -->
+  <rect x="498" y="182" width="218" height="178" rx="12" fill="#1E293B" stroke="#A78BFA" stroke-width="1.8" />
+  <text x="607" y="208" text-anchor="middle" fill="#C4B5FD" font-family="PingFang SC, Microsoft YaHei, Inter, system-ui, sans-serif" font-size="13.5" font-weight="700">agy-cua-desktop</text>
+  <text x="607" y="226" text-anchor="middle" fill="#94A3B8" font-family="PingFang SC, Microsoft YaHei, Inter, system-ui, sans-serif" font-size="11">agy-cua-desktop · v0.2.0</text>
+  <rect x="512" y="238" width="190" height="48" rx="8" fill="#2E1065" stroke="#8B5CF6" stroke-width="1" />
+  <text x="607" y="258" text-anchor="middle" fill="#F5F3FF" font-family="PingFang SC, Microsoft YaHei, Inter, system-ui, sans-serif" font-size="11" font-weight="600">脚本优先后台桌面 CUA</text>
+  <text x="607" y="275" text-anchor="middle" fill="#DDD6FE" font-family="PingFang SC, Microsoft YaHei, Inter, system-ui, sans-serif" font-size="10">&lt;150ms COM · 7 Eager + 45 Lazy</text>
+  <rect x="512" y="294" width="190" height="52" rx="8" fill="#0F172A" stroke="#334155" stroke-width="1" />
+  <text x="607" y="314" text-anchor="middle" fill="#F8FAFC" font-family="PingFang SC, Microsoft YaHei, Inter, system-ui, sans-serif" font-size="11" font-weight="600">cua-operator 多模态隔离</text>
+  <text x="607" y="331" text-anchor="middle" fill="#94A3B8" font-family="PingFang SC, Microsoft YaHei, Inter, system-ui, sans-serif" font-size="10">Node &gt;= 20 · 自指与密码库双禁</text>
+
+  <!-- Spoke 4: GitHub Control & Guard -->
+  <rect x="732" y="182" width="218" height="178" rx="12" fill="#1E293B" stroke="#FBBF24" stroke-width="1.8" />
+  <text x="841" y="208" text-anchor="middle" fill="#FCD34D" font-family="PingFang SC, Microsoft YaHei, Inter, system-ui, sans-serif" font-size="13.5" font-weight="700">agy-github</text>
+  <text x="841" y="226" text-anchor="middle" fill="#94A3B8" font-family="PingFang SC, Microsoft YaHei, Inter, system-ui, sans-serif" font-size="11">agy-github · v0.1.0</text>
+  <rect x="746" y="238" width="190" height="48" rx="8" fill="#451A03" stroke="#F59E0B" stroke-width="1" />
+  <text x="841" y="258" text-anchor="middle" fill="#FEF3C7" font-family="PingFang SC, Microsoft YaHei, Inter, system-ui, sans-serif" font-size="11" font-weight="600">零明文 OAuth 官方桥接</text>
+  <text x="841" y="275" text-anchor="middle" fill="#FDE68A" font-family="PingFang SC, Microsoft YaHei, Inter, system-ui, sans-serif" font-size="10">46+ 官方远程工具 + github_api</text>
+  <rect x="746" y="294" width="190" height="52" rx="8" fill="#0F172A" stroke="#334155" stroke-width="1" />
+  <text x="841" y="314" text-anchor="middle" fill="#F8FAFC" font-family="PingFang SC, Microsoft YaHei, Inter, system-ui, sans-serif" font-size="11" font-weight="600">四级 Turbo 安全护栏</text>
+  <text x="841" y="331" text-anchor="middle" fill="#94A3B8" font-family="PingFang SC, Microsoft YaHei, Inter, system-ui, sans-serif" font-size="10">Node &gt;= 20 · 沙盒证书原生信任</text>
+
+  <!-- Connectors Spokes -> Host -->
+  <path d="M139 360V384M373 360V384M607 360V384M841 360V384" stroke="#475569" stroke-width="2" />
+
+  <!-- Host Runtime Plane -->
+  <rect x="30" y="386" width="920" height="72" rx="14" fill="#0B1120" stroke="#475569" stroke-width="1.8" />
+  <text x="490" y="414" text-anchor="middle" fill="#F8FAFC" font-family="PingFang SC, Microsoft YaHei, Inter, system-ui, sans-serif" font-size="13.5" font-weight="700">Google Antigravity 宿主运行时（Desktop 2.0 · IDE · agy CLI）</text>
+  <text x="490" y="438" text-anchor="middle" fill="#94A3B8" font-family="PingFang SC, Microsoft YaHei, Inter, system-ui, sans-serif" font-size="11.5">自动目录发现（~/.gemini/config/plugins/） · LS 热刷新（GetAllPlugins / RefreshMcpServers） · PreToolUse 护栏层</text>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" fill="none">
+  <defs>
+    <linearGradient id="bgBase" x1="12" y1="12" x2="116" y2="116" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#1E293B" />
+    </linearGradient>
+    <linearGradient id="hubCore" x1="48" y1="48" x2="80" y2="80" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#6366F1" />
+    </linearGradient>
+  </defs>
+  <rect x="12" y="12" width="104" height="104" rx="24" fill="url(#bgBase)" stroke="#334155" stroke-width="2.5" />
+  <line x1="64" y1="64" x2="36" y2="36" stroke="#38BDF8" stroke-width="2.8" stroke-linecap="round" opacity="0.85" />
+  <line x1="64" y1="64" x2="92" y2="36" stroke="#34D399" stroke-width="2.8" stroke-linecap="round" opacity="0.85" />
+  <line x1="64" y1="64" x2="36" y2="92" stroke="#A78BFA" stroke-width="2.8" stroke-linecap="round" opacity="0.85" />
+  <line x1="64" y1="64" x2="92" y2="92" stroke="#FBBF24" stroke-width="2.8" stroke-linecap="round" opacity="0.85" />
+  <circle cx="36" cy="36" r="10" fill="#0C4A6E" stroke="#38BDF8" stroke-width="2.4" />
+  <circle cx="92" cy="36" r="10" fill="#064E3B" stroke="#34D399" stroke-width="2.4" />
+  <circle cx="36" cy="92" r="10" fill="#2E1065" stroke="#A78BFA" stroke-width="2.4" />
+  <circle cx="92" cy="92" r="10" fill="#451A03" stroke="#FBBF24" stroke-width="2.4" />
+  <polygon points="64,45 81,55 81,73 64,83 47,73 47,55" fill="url(#hubCore)" stroke="#F8FAFC" stroke-width="2.4" stroke-linejoin="round" />
+  <circle cx="64" cy="64" r="5.5" fill="#F8FAFC" />
+</svg>

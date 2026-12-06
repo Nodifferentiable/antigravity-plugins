@@ -1,0 +1,73 @@
+{
+  "name": "antigravity-plugins",
+  "version": "0.1.0",
+  "description": "Flagship portal meta-plugin, unified cross-platform CLI installer, and engineering blueprint for the Google Antigravity 1 + 4 plugins suite.",
+  "type": "module",
+  "author": {
+    "name": "Nodifferentiable",
+    "url": "https://github.com/Nodifferentiable"
+  },
+  "contributors": [
+    {
+      "name": "Nodifferentiable",
+      "url": "https://github.com/Nodifferentiable"
+    },
+    {
+      "name": "huxin-li",
+      "url": "https://github.com/huxin-li"
+    }
+  ],
+  "homepage": "https://github.com/Nodifferentiable/antigravity-plugins#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Nodifferentiable/antigravity-plugins.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Nodifferentiable/antigravity-plugins/issues"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "bin": {
+    "antigravity-suite": "./scripts/suite.mjs",
+    "agy-suite": "./scripts/suite.mjs"
+  },
+  "files": [
+    "plugin.json",
+    "registry/suite-catalog.json",
+    "scripts/suite.mjs",
+    "skills/antigravity-suite/SKILL.md",
+    "assets/*.svg",
+    "docs/*.md",
+    "install.ps1",
+    "install.sh",
+    "INSTALL_FOR_AGENT.md",
+    "README.md",
+    "README.zh-CN.md",
+    "CHANGELOG.md",
+    "CONTRIBUTING.md",
+    "SECURITY.md",
+    "CODE_OF_CONDUCT.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test ./test/*.test.mjs",
+    "catalog:check": "node ./scripts/suite.mjs presets --json",
+    "doctor": "node ./scripts/suite.mjs doctor"
+  },
+  "keywords": [
+    "antigravity",
+    "google-antigravity",
+    "antigravity-plugins",
+    "antigravity-suite",
+    "agy",
+    "plugins",
+    "skills",
+    "mcp",
+    "memory-harness",
+    "context-monitor",
+    "cua-desktop",
+    "github"
+  ]
+}

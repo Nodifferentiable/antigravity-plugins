@@ -1,0 +1,73 @@
+name: Catalog Health
+
+on:
+  schedule:
+    - cron: "17 3 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: catalog-health-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verify-spokes:
+    name: Verify live spoke repositories & manifest parity
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+
+      - name: Setup Node.js 20
+        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7
+        with:
+          node-version: 20
+
+      - name: Check spoke repositories and plugin.json parity
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          node -e '
+          import("node:fs").then(async ({ default: fs }) => {
+            const catalog = JSON.parse(fs.readFileSync("registry/suite-catalog.json", "utf8"));
+            const headers = {
+              "User-Agent": "antigravity-plugins-catalog-health",
+              ...(process.env.GH_TOKEN ? { Authorization: `Bearer ${process.env.GH_TOKEN}` } : {}),
+            };
+            const failures = [];
+            for (const plugin of catalog.plugins) {
+              const apiUrl = `https://api.github.com/repos/Nodifferentiable/${plugin.repoName}`;
+              const contentsUrl = `https://api.github.com/repos/Nodifferentiable/${plugin.repoName}/contents/plugin.json?ref=main`;
+              const repoResp = await fetch(apiUrl, { headers });
+              if (!repoResp.ok) {
+                failures.push(`${plugin.repoName}: repo API returned HTTP ${repoResp.status}`);
+                continue;
+              }
+              const manifestResp = await fetch(contentsUrl, {
+                headers: {
+                  ...headers,
+                  Accept: "application/vnd.github.raw+json",
+                },
+              });
+              if (!manifestResp.ok) {
+                failures.push(`${plugin.repoName}: plugin.json returned HTTP ${manifestResp.status}`);
+                continue;
+              }
+              const manifest = await manifestResp.json();
+              if (manifest.name !== plugin.id) {
+                failures.push(`${plugin.repoName}: manifest.name="${manifest.name}" !== catalog.id="${plugin.id}"`);
+              }
+              if (manifest.version !== plugin.version) {
+                failures.push(`${plugin.repoName}: manifest.version="${manifest.version}" !== catalog.version="${plugin.version}"`);
+              }
+              console.log(`OK ${plugin.repoName} -> ${manifest.name}@${manifest.version}`);
+            }
+            if (failures.length > 0) {
+              for (const f of failures) console.error("ERROR:", f);
+              process.exit(1);
+            }
+          });
+          '

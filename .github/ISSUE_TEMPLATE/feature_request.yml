@@ -1,0 +1,30 @@
+name: Feature Request
+description: Propose a new preset, suite CLI capability, or cross-plugin playbook
+title: "[Feat]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or Use Case
+      description: What installation, diagnostics, or cross-plugin orchestration problem are you solving?
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Area
+      options:
+        - suite.mjs CLI / Presets
+        - Cross-Plugin Playbook
+        - Plugin Engineering Standard
+        - Documentation & Visuals
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed Solution
+      description: Describe the expected CLI flags, catalog fields, or documentation additions.
+    validations:
+      required: true
