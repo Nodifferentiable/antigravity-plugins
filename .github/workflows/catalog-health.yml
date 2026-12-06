@@ -39,8 +39,8 @@ jobs:
             };
             const failures = [];
             for (const plugin of catalog.plugins) {
-              const apiUrl = `https://api.github.com/repos/Nodifferentiable/${plugin.repoName}`;
-              const contentsUrl = `https://api.github.com/repos/Nodifferentiable/${plugin.repoName}/contents/plugin.json?ref=main`;
+              const apiUrl = `https://api.github.com/repos/antigravity-plugins/${plugin.repoName}`;
+              const contentsUrl = `https://api.github.com/repos/antigravity-plugins/${plugin.repoName}/contents/plugin.json?ref=main`;
               const repoResp = await fetch(apiUrl, { headers });
               if (!repoResp.ok) {
                 failures.push(`${plugin.repoName}: repo API returned HTTP ${repoResp.status}`);

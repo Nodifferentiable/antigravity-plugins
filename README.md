@@ -17,9 +17,10 @@
 [![Python >= 3.10](https://img.shields.io/badge/python-%3E%3D3.10%20(optional)-34D399?style=flat-square&logo=python&logoColor=white&labelColor=0F172A)](#quick-install)
 [![Runtime Deps](https://img.shields.io/badge/runtime%20deps-0-38BDF8?style=flat-square&labelColor=0F172A)](#6-engineering-pillars)
 [![Platforms](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-64748B?style=flat-square&labelColor=0F172A)](#quick-install)
+[![Interactive Studio](https://img.shields.io/badge/studio-antigravity--plugins.github.io-0052FF?style=flat-square&labelColor=0F172A)](https://antigravity-plugins.github.io)
 [![MIT License](https://img.shields.io/badge/license-MIT-22C55E?style=flat-square&labelColor=0F172A)](LICENSE)
 
-English · [简体中文](README.zh-CN.md) · [1 + 4 Architecture](#1--4-suite-architecture) · [Quick Install](#quick-install) · [Plugin Showcase](#suite-plugin-showcase) · [Presets](#preset-comparison) · [Playbooks](docs/PLAYBOOKS.md) · [Engineering Standard](docs/PLUGIN_STANDARD.md) · [FAQ](#faq)
+English · [简体中文](README.zh-CN.md) · [Interactive Studio](https://antigravity-plugins.github.io) · [1 + 4 Architecture](#1--4-suite-architecture) · [Included Skills](#5-included-slash-skills--4-runtime-plugins) · [Quick Install](#quick-install) · [Plugin Showcase](#suite-plugin-showcase) · [Presets](#preset-comparison) · [Playbooks](docs/PLAYBOOKS.md) · [Engineering Standard](docs/PLUGIN_STANDARD.md) · [FAQ](#faq)
 
 </div>
 
@@ -44,6 +45,18 @@ English · [简体中文](README.zh-CN.md) · [1 + 4 Architecture](#1--4-suite-a
 </p>
 
 Each spoke repository stays completely standalone (installable on its own or via this hub), zero-bloat, and aligned to Antigravity's native plugin discovery path (`~/.gemini/config/plugins/` or `<project>/.agents/plugins/`).
+
+## 5 Included `/slash` Skills + 4 Runtime Plugins
+
+Install once to unlock **five zero-idle-cost Agent Skills** (loaded on demand when invoked) alongside **four sandboxed MCP & hook plugins**:
+
+| Slash Skill | Trigger Scenario | Paired Runtime Plugin |
+| :--- | :--- | :--- |
+| **`/antigravity-suite`** | Audit, install, update, or troubleshoot suite plugins in chat | [`antigravity-plugins`](https://github.com/antigravity-plugins/antigravity-plugins) *(0 MCP / 0 Hooks)* |
+| **`/memory-harness`** | Manage 5-track memory, native rules, live trace, and todos | [`agy-memory-harness`](https://github.com/antigravity-plugins/agy-memory-harness) (`memory-harness_harness`) |
+| **`/context-monitor`** | Inspect exact context fill, 3-way cache hit rates, credits & `tok/s` | [`agy-context-monitor`](https://github.com/antigravity-plugins/agy-context-monitor) (`context-monitor_monitor`) |
+| **`/cua-desktop`** | Run background-first Windows/macOS/Linux GUI & browser automation | [`agy-cua-desktop`](https://github.com/antigravity-plugins/agy-cua-desktop) (`agy-cua-desktop_cua`) |
+| **`/github`** | Manage repos, PRs, Issues, Releases & Actions safely in `Turbo` | [`agy-github`](https://github.com/antigravity-plugins/agy-github) (`agy-github_github`) |
 
 ---
 

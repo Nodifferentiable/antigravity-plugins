@@ -17,9 +17,10 @@
 [![Python >= 3.10](https://img.shields.io/badge/python-%3E%3D3.10%20(可选)-34D399?style=flat-square&logo=python&logoColor=white&labelColor=0F172A)](#快速安装)
 [![零运行期依赖](https://img.shields.io/badge/runtime%20deps-0-38BDF8?style=flat-square&labelColor=0F172A)](#六大工程规范)
 [![支持平台](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-64748B?style=flat-square&labelColor=0F172A)](#快速安装)
+[![交互官网](https://img.shields.io/badge/studio-antigravity--plugins.github.io-0052FF?style=flat-square&labelColor=0F172A)](https://antigravity-plugins.github.io)
 [![MIT 协议](https://img.shields.io/badge/license-MIT-22C55E?style=flat-square&labelColor=0F172A)](LICENSE)
 
-[English](README.md) · 简体中文 · [1 + 4 架构](#1--4-全栈套件架构) · [快速安装](#快速安装) · [插件矩阵](#四大核心插件全景展示) · [预设对比](#预设方案与别名对照) · [协同手册](docs/PLAYBOOKS.zh-CN.md) · [工程规范](docs/PLUGIN_STANDARD.zh-CN.md) · [常见问题](#常见问题)
+[English](README.md) · 简体中文 · [官网交互面板](https://antigravity-plugins.github.io) · [1 + 4 架构](#1--4-全栈套件架构) · [内置技能矩阵](#5-个按需触发-slash-skills--4-款运行时插件) · [快速安装](#快速安装) · [插件矩阵](#四大核心插件全景展示) · [预设对比](#预设方案与别名对照) · [协同手册](docs/PLAYBOOKS.zh-CN.md) · [工程规范](docs/PLUGIN_STANDARD.zh-CN.md) · [常见问题](#常见问题)
 
 </div>
 
@@ -44,6 +45,18 @@
 </p>
 
 4 个插件仓库各自独立维护、零耦合，既可单仓独立安装，也可通过本门户仓的 `scripts/suite.mjs` 按预设或别名批量部署到 `~/.gemini/config/plugins/`（或仓库级 `.agents/plugins/`）。
+
+## 5 个按需触发 `/slash` Skills + 4 款运行时插件
+
+一次安装即可同时获得 **5 个零常驻消耗的按需斜杠技能** 与 **4 款沙盒级运行时插件**：
+
+| 斜杠技能 (Skill) | 触发场景与作用 | 配套运行时插件 |
+| :--- | :--- | :--- |
+| **`/antigravity-suite`** | 对话内一键体检、安装、升级、切换预设或排查全套环境 | [`antigravity-plugins`](https://github.com/antigravity-plugins/antigravity-plugins) *(0 MCP / 0 Hooks)* |
+| **`/memory-harness`** | 管理五轨零污染记忆、原生规则工作台、实时轨迹与待办 | [`agy-memory-harness`](https://github.com/antigravity-plugins/agy-memory-harness) (`memory-harness_harness`) |
+| **`/context-monitor`** | 查看精确上下文占用、三类缓存命中率、等效额度与 `tok/s` | [`agy-context-monitor`](https://github.com/antigravity-plugins/agy-context-monitor) (`context-monitor_monitor`) |
+| **`/cua-desktop`** | 后台无头操控桌面软件与已登录 Chrome/Edge（`<150ms` COM） | [`agy-cua-desktop`](https://github.com/antigravity-plugins/agy-cua-desktop) (`agy-cua-desktop_cua`) |
+| **`/github`** | 在 `Turbo` 四级安全护栏下接管仓库、PR、Issues 与 Actions | [`agy-github`](https://github.com/antigravity-plugins/agy-github) (`agy-github_github`) |
 
 ---
 
